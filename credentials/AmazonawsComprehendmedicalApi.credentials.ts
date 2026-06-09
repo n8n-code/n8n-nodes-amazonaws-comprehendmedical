@@ -8,7 +8,7 @@ import type {
 export class AmazonawsComprehendmedicalApi implements ICredentialType {
 	name = 'N8nDevAmazonawsComprehendmedicalApi';
 
-	displayName = 'amazonaws-comprehendmedical API';
+	displayName = 'Amazonaws Comprehendmedical API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsComprehendmedical/amazonaws-comprehendmedical.png', dark: 'file:../nodes/AmazonawsComprehendmedical/amazonaws-comprehendmedical.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsComprehendmedicalApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://comprehendmedical.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-comprehendmedical API server',
+			description: 'The base URL of your Amazonaws Comprehendmedical API server',
 		},
 		{
 			displayName: 'API Key',

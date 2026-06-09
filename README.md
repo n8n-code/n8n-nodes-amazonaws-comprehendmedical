@@ -53,9 +53,36 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post describe entities detection v 2 job, Post describe icd 10 cm inference job, Post describe phi detection job, Post describe rx norm inference job, Post describe snomedct inference job, Post detect entities v 2, Post detect phi, Post infer icd 10 cm, Post infer rx norm, Post infer snomedct, Post list entities detection v 2 jobs, Post list icd 10 cm inference jobs, Post list phi detection jobs, Post list rx norm inference jobs, Post list snomedct inference jobs, Post start entities detection v 2 job, Post start icd 10 cm inference job, Post start phi detection job, Post start rx norm inference job, Post start snomedct inference job, Post stop entities detection v 2 job, Post stop icd 10 cm inference job, Post stop phi detection job, Post stop rx norm inference job, Post stop snomedct inference job |
+<details>
+<summary><b>Default</b> (25 operations)</summary>
+
+- Post Describe Entities Detection v2 Job
+- Post Describe ICD 10 CM Inference Job
+- Post Describe PHI Detection Job
+- Post Describe Rx Norm Inference Job
+- Post Describe SNOMEDCT Inference Job
+- Post Detect Entities v2
+- Post Detect PHI
+- Post Infer ICD 10 CM
+- Post Infer Rx Norm
+- Post Infer SNOMEDCT
+- Post List Entities Detection v2 Jobs
+- Post List ICD 10 CM Inference Jobs
+- Post List PHI Detection Jobs
+- Post List Rx Norm Inference Jobs
+- Post List SNOMEDCT Inference Jobs
+- Post Start Entities Detection v2 Job
+- Post Start ICD 10 CM Inference Job
+- Post Start PHI Detection Job
+- Post Start Rx Norm Inference Job
+- Post Start SNOMEDCT Inference Job
+- Post Stop Entities Detection v2 Job
+- Post Stop ICD 10 CM Inference Job
+- Post Stop PHI Detection Job
+- Post Stop Rx Norm Inference Job
+- Post Stop SNOMEDCT Inference Job
+
+</details>
 
 ---
 

@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsComprehendmedical implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-comprehendmedical',
+		displayName: 'Amazonaws Comprehendmedical',
 		name: 'N8nDevAmazonawsComprehendmedical',
 		icon: { light: 'file:./amazonaws-comprehendmedical.png', dark: 'file:./amazonaws-comprehendmedical.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Comprehend Medical; extracts structured information from unstructured clinical text. Use these actions to gain insight in your documents',
-		defaults: { name: 'amazonaws-comprehendmedical' },
+		description: 'Extract structured data from unstructured clinical text.',
+		defaults: { name: 'Amazonaws Comprehendmedical' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

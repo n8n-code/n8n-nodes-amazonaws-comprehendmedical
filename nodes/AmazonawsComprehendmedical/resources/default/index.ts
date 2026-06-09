@@ -15,9 +15,9 @@ export const defaultDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "Describe Entities Detection V 2 Job",
-					"value": "Describe Entities Detection V 2 Job",
-					"action": "Describe Entities Detection V 2 Job",
+					"name": "Describe Entities Detection v2 Job",
+					"value": "Describe Entities Detection v2 Job",
+					"action": "Describe Entities Detection v2 Job",
 					"description": "Gets the properties associated with a medical entities detection job. Use this operation to get the status of a detection job.",
 					"routing": {
 						"request": {
@@ -75,9 +75,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Detect Entities V 2",
-					"value": "Detect Entities V 2",
-					"action": "Detect Entities V 2",
+					"name": "Detect Entities v2",
+					"value": "Detect Entities v2",
+					"action": "Detect Entities v2",
 					"description": "<p>Inspects the clinical text for a variety of medical entities and returns specific information about them such as entity category, location, and confidence score on that information. Amazon Comprehend Medical only detects medical entities in English language texts.</p> <p>The <code>DetectEntitiesV2</code> operation replaces the <a>DetectEntities</a> operation. This new action uses a different model for determining the entities in your medical text and changes the way that some entities are returned in the output. You should use the <code>DetectEntitiesV2</code> operation in all new applications.</p> <p>The <code>DetectEntitiesV2</code> operation returns the <code>Acuity</code> and <code>Direction</code> entities as attributes instead of types. </p>",
 					"routing": {
 						"request": {
@@ -135,9 +135,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "List Entities Detection V 2 Jobs",
-					"value": "List Entities Detection V 2 Jobs",
-					"action": "List Entities Detection V 2 Jobs",
+					"name": "List Entities Detection v2 Jobs",
+					"value": "List Entities Detection v2 Jobs",
+					"action": "List Entities Detection v2 Jobs",
 					"description": "Gets a list of medical entity detection jobs that you have submitted.",
 					"routing": {
 						"request": {
@@ -195,9 +195,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Start Entities Detection V 2 Job",
-					"value": "Start Entities Detection V 2 Job",
-					"action": "Start Entities Detection V 2 Job",
+					"name": "Start Entities Detection v2 Job",
+					"value": "Start Entities Detection v2 Job",
+					"action": "Start Entities Detection v2 Job",
 					"description": "Starts an asynchronous medical entity detection job for a collection of documents. Use the <code>DescribeEntitiesDetectionV2Job</code> operation to track the status of a job.",
 					"routing": {
 						"request": {
@@ -255,9 +255,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Stop Entities Detection V 2 Job",
-					"value": "Stop Entities Detection V 2 Job",
-					"action": "Stop Entities Detection V 2 Job",
+					"name": "Stop Entities Detection v2 Job",
+					"value": "Stop Entities Detection v2 Job",
+					"action": "Stop Entities Detection v2 Job",
 					"description": "Stops a medical entities detection job in progress.",
 					"routing": {
 						"request": {
@@ -331,7 +331,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Describe Entities Detection V 2 Job"
+						"Describe Entities Detection v2 Job"
 					]
 				}
 			}
@@ -344,7 +344,7 @@ export const defaultDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Comprehend Medical 20181030 Describe Entities Detection V 2 Job",
+					"name": "Comprehend Medical 20181030 Describe Entities Detection v2 Job",
 					"value": "ComprehendMedical_20181030.DescribeEntitiesDetectionV2Job"
 				}
 			],
@@ -361,14 +361,14 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Describe Entities Detection V 2 Job"
+						"Describe Entities Detection v2 Job"
 					]
 				}
 			}
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -387,7 +387,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Describe Entities Detection V 2 Job"
+						"Describe Entities Detection v2 Job"
 					]
 				}
 			}
@@ -412,7 +412,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Describe Entities Detection V 2 Job"
+						"Describe Entities Detection v2 Job"
 					]
 				}
 			}
@@ -468,7 +468,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -568,7 +568,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -668,7 +668,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -768,7 +768,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -831,7 +831,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Detect Entities V 2"
+						"Detect Entities v2"
 					]
 				}
 			}
@@ -844,7 +844,7 @@ export const defaultDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Comprehend Medical 20181030 Detect Entities V 2",
+					"name": "Comprehend Medical 20181030 Detect Entities v2",
 					"value": "ComprehendMedical_20181030.DetectEntitiesV2"
 				}
 			],
@@ -861,7 +861,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Detect Entities V 2"
+						"Detect Entities v2"
 					]
 				}
 			}
@@ -887,7 +887,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Detect Entities V 2"
+						"Detect Entities v2"
 					]
 				}
 			}
@@ -912,7 +912,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Detect Entities V 2"
+						"Detect Entities v2"
 					]
 				}
 			}
@@ -1331,7 +1331,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"List Entities Detection V 2 Jobs"
+						"List Entities Detection v2 Jobs"
 					]
 				}
 			}
@@ -1344,7 +1344,7 @@ export const defaultDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Comprehend Medical 20181030 List Entities Detection V 2 Jobs",
+					"name": "Comprehend Medical 20181030 List Entities Detection v2 Jobs",
 					"value": "ComprehendMedical_20181030.ListEntitiesDetectionV2Jobs"
 				}
 			],
@@ -1361,7 +1361,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"List Entities Detection V 2 Jobs"
+						"List Entities Detection v2 Jobs"
 					]
 				}
 			}
@@ -1386,7 +1386,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"List Entities Detection V 2 Jobs"
+						"List Entities Detection v2 Jobs"
 					]
 				}
 			}
@@ -1411,7 +1411,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"List Entities Detection V 2 Jobs"
+						"List Entities Detection v2 Jobs"
 					]
 				}
 			}
@@ -1436,7 +1436,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"List Entities Detection V 2 Jobs"
+						"List Entities Detection v2 Jobs"
 					]
 				}
 			}
@@ -1461,7 +1461,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"List Entities Detection V 2 Jobs"
+						"List Entities Detection v2 Jobs"
 					]
 				}
 			}
@@ -2076,7 +2076,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2089,7 +2089,7 @@ export const defaultDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Comprehend Medical 20181030 Start Entities Detection V 2 Job",
+					"name": "Comprehend Medical 20181030 Start Entities Detection v2 Job",
 					"value": "ComprehendMedical_20181030.StartEntitiesDetectionV2Job"
 				}
 			],
@@ -2106,7 +2106,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2132,7 +2132,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2158,7 +2158,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2184,7 +2184,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2209,7 +2209,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2234,7 +2234,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2259,7 +2259,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2291,7 +2291,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -2316,7 +2316,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Start Entities Detection V 2 Job"
+						"Start Entities Detection v2 Job"
 					]
 				}
 			}
@@ -3371,7 +3371,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Stop Entities Detection V 2 Job"
+						"Stop Entities Detection v2 Job"
 					]
 				}
 			}
@@ -3384,7 +3384,7 @@ export const defaultDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Comprehend Medical 20181030 Stop Entities Detection V 2 Job",
+					"name": "Comprehend Medical 20181030 Stop Entities Detection v2 Job",
 					"value": "ComprehendMedical_20181030.StopEntitiesDetectionV2Job"
 				}
 			],
@@ -3401,14 +3401,14 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Stop Entities Detection V 2 Job"
+						"Stop Entities Detection v2 Job"
 					]
 				}
 			}
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -3427,7 +3427,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Stop Entities Detection V 2 Job"
+						"Stop Entities Detection v2 Job"
 					]
 				}
 			}
@@ -3452,7 +3452,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Stop Entities Detection V 2 Job"
+						"Stop Entities Detection v2 Job"
 					]
 				}
 			}
@@ -3508,7 +3508,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -3608,7 +3608,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -3708,7 +3708,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -3808,7 +3808,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
